@@ -1,0 +1,16 @@
+{
+ "name": "anom_efficientad",
+ "group": "ANOM",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, AUROC above 0.6",
+ "metric": "AUROC",
+ "value": 0.6077,
+ "chance": 0.5,
+ "first10_loss": 0.03046,
+ "last10_loss": 0.01289,
+ "gpu_h": 0.027,
+ "gpu": "1",
+ "date": "2026-12-14 08:23",
+ "notes": "EfficientAD (Batzner et al. 2024) student-teacher part only: PDN student regresses frozen ResNet-18 layer2 features (paper: distilled teacher + autoencoder branch); normal train 7433, test 6699 (4848 anomalies); steps 3000"
+}
